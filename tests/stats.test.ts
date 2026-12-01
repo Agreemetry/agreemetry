@@ -27,7 +27,7 @@ describe('distributions', () => {
 });
 
 describe("Cohen's kappa", () => {
-  it('textbook example: 50 items, po 0.70, pe 0.50, kappa 0.40', () => {
+  it('constructed example: 50 items, po 0.70, pe 0.50, kappa 0.40', () => {
     const t = { categories: ['yes', 'no'], counts: [[20, 5], [10, 15]], n: 50 };
     const k = cohenKappa(t);
     expect(k.po).toBeCloseTo(0.7, 12);
@@ -81,7 +81,7 @@ describe("Fleiss' kappa", () => {
 });
 
 describe("Gwet's AC1", () => {
-  it('matches an independent implementation, complete and with missing ratings', () => {
+  it('matches a separate Python implementation, complete and with missing ratings', () => {
     expect(gwetAC1(M(fx.three_raters.matrix), fx.three_raters.categories).value).toBeCloseTo(fx.three_raters.ac1, 10);
     expect(gwetAC1(M(fx.alpha_random.matrix), fx.alpha_random.order).value).toBeCloseTo(fx.alpha_random.ac1, 10);
   });

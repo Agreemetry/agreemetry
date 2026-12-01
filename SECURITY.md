@@ -27,4 +27,4 @@ Out of scope:
 
 ## Supported versions
 
-Security fixes go into the latest release on `main`. Operators should apply new releases and migrations promptly.
+Security fixes are made on `main`. Operators should update to it and apply new migrations promptly.

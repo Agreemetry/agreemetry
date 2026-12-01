@@ -10,7 +10,7 @@ Core (src/core), pure TypeScript: types, workflow (assignment, comparison, item 
 resolution (options, approvals), statistics, analysis, import, export.
 ```
 
-The same rules exist twice: in TypeScript for the local workspace, and in SQL for the shared server. `tests/sql.test.ts` runs the SQL in an embedded Postgres and checks that it produces the same item states as the TypeScript on every demonstration item, so the two cannot drift silently.
+The same rules exist twice: in TypeScript for the local workspace, and in SQL for the shared server. `tests/sql.test.ts` runs the SQL in an embedded Postgres and checks that it produces the same item states as the TypeScript on every demonstration item, so a change to the item-state rules in one language without the other fails the tests.
 
 ## Integrity guarantees
 

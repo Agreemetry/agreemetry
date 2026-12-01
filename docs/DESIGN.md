@@ -73,26 +73,24 @@ The logo is two overlapping circles, indigo and teal: two independent judgments,
 
 ## How the colours were checked
 
-**Palette checks.** The state and rater palettes were run through a palette validator that computes, rather than estimates, four things:
-- lightness within a band suitable for marks;
-- enough colour that a hue does not read as grey;
-- separation between neighbouring colours under simulated red-green colour vision deficiency (OKLab distance times 100, target at least 8);
-- separation for full colour vision (at least 15).
+**Separation.** Neighbouring colours were compared in the order they appear in the workflow bar and the rater legend. Colour vision deficiency was simulated with the matrices of Machado, Oliveira and Fernandes (2009) at full severity, for protanopia and deuteranopia, and the smaller of the two distances is reported. Distance is the Euclidean distance in OKLab (Ottosson, 2020) multiplied by 100. The targets are at least 8 under simulated deficiency and at least 15 for full colour vision. Contrast is the WCAG 2 contrast ratio against the surface colour.
 
-Results on the final values:
+| Set | Closest neighbours, colour vision deficiency | Closest neighbours, full colour vision | Below 3:1 against the surface |
+|---|---|---|---|
+| States, light: the five coloured states | 19.8 | 19.9 | Resolution proposed (amber), 2.49:1 |
+| States, light: all eight, with the pending greys | 15.5 | 15.6 | Also awaiting judgments (2.56:1) and unassigned (1.48:1) |
+| States, dark: the five coloured states | 12.3 | 15.2 | None |
+| States, dark: all eight, with the pending greys | 12.3 | 14.0 | Unassigned (1.70:1) |
+| Raters, light | 15.0 | 19.1 | None |
+| Raters, dark | 13.6 | 16.8 | None |
 
-| Set | Lightness and colour | Worst neighbour, colour vision deficiency | Worst neighbour, full colour vision | Contrast with background |
-|---|---|---|---|---|
-| States, light | pass | 19.8 | 19.9 | pass, except amber at 2.49:1 |
-| States, dark | pass | 12.3 | 15.2 | pass |
-| Raters, light | pass | 15.0 | 19.1 | pass |
-| Raters, dark | pass | 13.6 | 16.8 | pass |
-
-Amber falls below 3:1 against white by design. It always appears with a label and a count (legend, badge text), which is the required mitigation. The first candidate order put amber beside orange in the workflow bar and failed the full-colour-vision check (13.9). The order was changed so that escalated sits between them.
+Amber and the pending greys fall below 3:1 against the surface. They always appear with a label and a count (legend entry or badge text), so colour is never the only cue. In the dark theme the two darkest greys, awaiting judgments and unassigned, are 14.0 apart for full colour vision, just under the target; they differ in lightness, sit together at the pending end of the bar, and are always labelled. Amber and orange are only 8.9 apart for full colour vision, so they are never placed side by side: escalated sits between them in the workflow bar.
 
 **Text contrast.** Every text colour meets 4.5:1 on its background in both themes. Main and secondary text are above 8:1. The state text colours on their soft backgrounds range from 4.84:1 (disagreement text, light) to 8.84:1 (proposed text, dark).
 
-**Behaviour.** The automated tests and the browser test (light, dark and phone width) run on every change.
+**Behaviour.** The automated tests and the browser test, which checks the dark theme and a phone width of 390 pixels for horizontal scrolling, run on every push and pull request.
+
+**References.** Machado, G. M., Oliveira, M. M., and Fernandes, L. A. F. (2009). A physiologically-based model for simulation of color vision deficiency. *IEEE Transactions on Visualization and Computer Graphics*, 15(6), 1291 to 1298. Ottosson, B. (2020). A perceptual color space for image processing. https://bottosson.github.io/posts/oklab/. World Wide Web Consortium (2018). *Web Content Accessibility Guidelines (WCAG) 2.1*.
 
 ## Rules for contributors
 

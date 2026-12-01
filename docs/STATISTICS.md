@@ -66,10 +66,11 @@ Interpretation bands (Landis and Koch, 1977) are shown as conventions, not stand
 
 - Krippendorff (2011), four observers and twelve units with missing data: alpha 0.743 (nominal), 0.815 (ordinal), 0.849 (interval), 0.797 (ratio);
 - Fleiss (1971), ten subjects and fourteen raters: kappa 0.210;
-- Shrout and Fleiss (1979), six targets and four judges: ICC 0.17, 0.29, 0.71, 0.44, 0.62, 0.91;
-- the textbook two-rater example: kappa 0.40.
+- Shrout and Fleiss (1979), six targets and four judges: ICC 0.17, 0.29, 0.71, 0.44, 0.62, 0.91.
 
-**Independent implementations** (`tests/reference/make_fixtures.py`, matched to ten decimals):
+A constructed two-rater example (50 items, observed agreement 0.70, chance agreement 0.50, kappa 0.40) checks the arithmetic.
+
+**Other implementations** (`tests/reference/make_fixtures.py`; coefficients matched to ten decimal places, distribution quantiles to six to eight):
 
 | Implementation | Checks |
 |---|---|
@@ -78,7 +79,7 @@ Interpretation bands (Landis and Koch, 1977) are shown as conventions, not stand
 | statsmodels `fleiss_kappa` | Fleiss' kappa |
 | The `krippendorff` package | Alpha at all four levels, with 25% of ratings missing |
 | scipy F, beta and normal quantiles | The interval machinery |
-| An independent Python implementation of Gwet's formulas | AC1 |
+| A separate Python implementation of Gwet's (2014) formulas, written from the published equations | AC1 |
 
 ## References
 

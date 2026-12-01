@@ -68,7 +68,7 @@ npm run build && npx vite preview --port 4173 &
 npm run test:e2e -- http://localhost:4173/ e2e-shots "<path to chrome or msedge>"
 ```
 
-- **Statistics** reproduce published worked examples (Krippendorff 2011; Fleiss 1971; Shrout and Fleiss 1979) and match scikit-learn, statsmodels, the `krippendorff` package and scipy to ten decimals. See [docs/STATISTICS.md](docs/STATISTICS.md).
+- **Statistics** reproduce published worked examples (Krippendorff 2011; Fleiss 1971; Shrout and Fleiss 1979) and match scikit-learn, statsmodels and the `krippendorff` package to ten decimal places; the distribution quantiles behind the intervals match scipy to six or more. See [docs/STATISTICS.md](docs/STATISTICS.md).
 - **The SQL schema** runs in PGlite, an embedded Postgres. Its item states equal the TypeScript states on every demonstration item, and the tests cover blinding, roles, labs, API tokens, the events feed, published results and webhooks.
 
 ## Documentation
