@@ -52,6 +52,12 @@ const GUIDE = `## How Agreemetry works
 - **Administrator:** configuration, team, imports, oversight, statistics and exports. Sees everything, including blinded fields.
 - **Adjudicator:** rates assigned items and takes part in resolving their own disputed items after disclosure.
 - **Lead or final reviewer:** sees disclosed judgments, facilitates, and finalizes escalated or lead-decided items.
+
+## Citing Agreemetry
+
+If Agreemetry supports your research, please cite it:
+
+Feyijimi, T. (2026). *Agreemetry: Research adjudication and interrater reliability* [Computer software]. https://agreemetry.org
 `;
 
 export function GuidePage({ v }: { v: ProjectView }) {

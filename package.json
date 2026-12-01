@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "Independent judgments, transparent consensus, reproducible reliability: an open-source research adjudication and interrater reliability platform.",
+  "author": "Taiwo Feyijimi",
   "license": "Apache-2.0",
   "homepage": "https://agreemetry.org",
   "repository": {

@@ -329,7 +329,8 @@ function readme(data: ProjectData, tables: Table[]): string {
   return [`Agreemetry export: ${data.project.name}`, `Exported ${nowIso()}`, '', 'Files:', ...tables.map((t) => `- ${t.name}.csv (${t.rows.length} rows): ${t.description}`),
     '- project_config.json: full project configuration', '- codebook.md: variables, codes, rules and documents', '- project_archive.agreemetry.json: complete archive, re-importable into Agreemetry',
     '- load_in_R.R, load_in_python.py, load_in_stata.do: loader scripts', '', 'Encoding UTF-8, comma-separated, CRLF line endings, empty cell = missing. Times are UTC (ISO 8601).',
-    'Reliability is computed from submitted independent assessments only; consensus values never replace them.'].join('\n');
+    'Reliability is computed from submitted independent assessments only; consensus values never replace them.', '',
+    'Please cite: Feyijimi, T. (2026). Agreemetry: Research adjudication and interrater reliability [Computer software]. https://agreemetry.org'].join('\n');
 }
 
 export async function excelExport(data: ProjectData, opts: ExportOptions = {}): Promise<Blob> {

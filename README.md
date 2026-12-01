@@ -101,7 +101,21 @@ Contributions of every kind are welcome: bug reports, documentation, translation
 
 ## Citing Agreemetry
 
-If Agreemetry supports your research, please cite it. GitHub shows a citation from [CITATION.cff](CITATION.cff) under *Cite this repository*.
+If Agreemetry supports your research, please cite it:
+
+> Feyijimi, T. (2026). *Agreemetry: Research adjudication and interrater reliability* (Version 1.0.0) [Computer software]. https://github.com/Agreemetry/agreemetry
+
+```bibtex
+@software{feyijimi2026agreemetry,
+  author  = {Feyijimi, Taiwo},
+  title   = {Agreemetry: Research adjudication and interrater reliability},
+  year    = {2026},
+  version = {1.0.0},
+  url     = {https://github.com/Agreemetry/agreemetry}
+}
+```
+
+The same citation is in [CITATION.cff](CITATION.cff), which GitHub offers under *Cite this repository*.
 
 ## Licence and name
 
