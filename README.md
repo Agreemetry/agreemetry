@@ -99,10 +99,6 @@ docs/            user, statistics, API, deployment, hosting, architecture and da
 
 Contributions of every kind are welcome: bug reports, documentation, translations, statistical checks, and code. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md). Security issues go through [SECURITY.md](SECURITY.md), never a public issue. How decisions are made is in [GOVERNANCE.md](GOVERNANCE.md).
 
-## How Agreemetry was built
-
-Agreemetry was designed and directed by its maintainer and written with substantial help from an AI coding assistant (Claude, by Anthropic). Every change was reviewed, and the statistics are validated against published examples and independent implementations as described above. Contributors may use AI tools under the same conditions; see [CONTRIBUTING.md](CONTRIBUTING.md).
-
 ## Citing Agreemetry
 
 If Agreemetry supports your research, please cite it. GitHub shows a citation from [CITATION.cff](CITATION.cff) under *Cite this repository*.
