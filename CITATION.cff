@@ -10,10 +10,11 @@ authors:
   - given-names: Taiwo
     family-names: Feyijimi
     alias: tiamole
-repository-code: "https://github.com/agreemetry/agreemetry"
+repository-code: "https://github.com/Agreemetry/agreemetry"
 url: "https://agreemetry.org"
 license: Apache-2.0
 version: 1.0.0
+date-released: "2026-11-30"
 keywords:
   - interrater reliability
   - adjudication
